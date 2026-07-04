@@ -11,7 +11,7 @@ One thing that's important to me is honesty.
 
 If I believe I can build something, I'll give it everything I've got.
 
-If I don't think something is possible—or isn't the right solution, I'll say that before wasting anyone's time or money.
+If I don't think something is possible, or isn't the right solution, I'll say that before wasting anyone's time or money.
 
 ---
 
@@ -46,9 +46,9 @@ I'm currently exploring better ways to build reliable AI systems using agentic w
 
 ## 📫 Let's Connect
 
-- LinkedIn: https://www.linkedin.com/in/abdul-samad-569a23297/
-- Portfolio: https://my-portfolio-zeta-five-hy5fcuaobi.vercel.app/
-- Email: dev.abdsamad@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/abdul-samad-569a23297/
+🌐 Portfolio: https://my-portfolio-zeta-five-hy5fcuaobi.vercel.app/
+📧 Email: dev.abdsamad@gmail.com
 
 ---
 
