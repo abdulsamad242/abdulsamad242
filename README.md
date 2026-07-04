@@ -1,5 +1,6 @@
-# Hi, I'm Abdul Samad 👋
+# Building reliable AI systems that solve real business problems.
 
+Hi, I'm Abdul Samad 👋
 I'm a Full Stack AI Engineer who enjoys building AI systems that solve real business problems.
 
 The part of engineering I enjoy most isn't writing code, it's connecting different technologies until they work together like one reliable system.
