@@ -38,9 +38,9 @@ An automation workflow that streamlines CV creation and document generation.
 
 ---
 
-## 💡 What I'm Learning
+## 💡 Currently Building
 
-I'm currently exploring better ways to build reliable AI systems using agentic workflows, memory, orchestration, and modern full-stack technologies.
+I'm currently working on better ways to build reliable AI systems using agentic workflows, memory, orchestration, and modern full-stack technologies.
 
 ---
 
